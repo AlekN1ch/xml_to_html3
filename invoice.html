@@ -1,0 +1,265 @@
+<html>
+    <head>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Счет-фактура и документ об отгрузке</title>
+        <style>
+                    body {
+                    font-family: Arial, sans-serif;
+                    margin: 20px;
+                    line-height: 1.6;
+                    }
+                    .header {
+                    text-align: center;
+                    border-bottom: 2px solid #333;
+                    margin-bottom: 20px;
+                    padding-bottom: 10px;
+                    }
+                    .section {
+                    margin-bottom: 20px;
+                    border: 1px solid #ddd;
+                    padding: 15px;
+                    border-radius: 5px;
+                    }
+                    .section-title {
+                    background-color: #f5f5f5;
+                    padding: 10px;
+                    margin: -15px -15px 15px -15px;
+                    font-weight: bold;
+                    border-bottom: 1px solid #ddd;
+                    }
+                    .company-info {
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 20px;
+                    }
+                    .company-details {
+                    width: 48%;
+                    }
+                    .table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 10px 0;
+                    }
+                    .table th, .table td {
+                    border: 1px solid #ddd;
+                    padding: 8px;
+                    text-align: left;
+                    }
+                    .table th {
+                    background-color: #f2f2f2;
+                    font-weight: bold;
+                    }
+                    .total-row {
+                    font-weight: bold;
+                    background-color: #e8f4fd;
+                    }
+                    .product-row:nth-child(even) {
+                    background-color: #f9f9f9;
+                    }
+                    .signature {
+                    margin-top: 30px;
+                    text-align: right;
+                    }
+                    .contact-info {
+                    margin-top: 10px;
+                    font-size: 0.9em;
+                    color: #666;
+                    }
+                </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Счет-фактура и документ об отгрузке товаров</h1>
+            <p>КНД: 1115131</p>
+            <p>Дата составления: 10.06.2024</p>
+            <p>Номер документа: 10061</p>
+        </div>
+        <div class="section">
+            <div class="section-title">Информация о документе</div>
+            <div class="company-info">
+                <div class="company-details">
+                    <h3>Продавец:</h3>
+                    <div class="company-details">
+                        <p>
+                            <strong>Наименование:</strong>ООО "Наша компания"
+                        </p>
+                        <p>
+                            <strong>ИНН:</strong>1000000001
+                        </p>
+                        <p>
+                            <strong>КПП:</strong>100000001
+                        </p>
+                        <p>
+                            <strong>Адрес:</strong>143350,
+                Москва г,
+                ул. Пушкина,
+                д. 1
+                        </p>
+                        <p>
+                            <strong>Банк:</strong>АО "БАНК"
+                        </p>
+                        <p>
+                            <strong>БИК:</strong>100000001
+                        </p>
+                        <p>
+                            <strong>Счет:</strong>10000000000000000001
+                        </p>
+                        <div class="contact-info">
+                            <p>
+                                <strong>Телефон:</strong>+7(495)100-00-01
+                            </p>
+                            <p>
+                                <strong>Email:</strong>company@company.com
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="company-details">
+                    <h3>Покупатель:</h3>
+                    <div class="company-details">
+                        <p>
+                            <strong>Наименование:</strong>ООО "Покупатель"
+                        </p>
+                        <p>
+                            <strong>ИНН:</strong>2000000002
+                        </p>
+                        <p>
+                            <strong>КПП:</strong>200000002
+                        </p>
+                        <p>
+                            <strong>Адрес:</strong>105187,
+                Москва г,
+                ул. Советская,
+                д. 5
+                        </p>
+                        <p>
+                            <strong>Банк:</strong>АО "БАНК"
+                        </p>
+                        <p>
+                            <strong>БИК:</strong>200000002
+                        </p>
+                        <p>
+                            <strong>Счет:</strong>20000000000000000002
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <div class="section-title">Грузоотправитель и грузополучатель</div>
+            <div class="company-info">
+                <div class="company-details">
+                    <h4>Грузоотправитель:</h4>
+                    <div class="company-details">
+                        <p>
+                            <strong>Наименование:</strong>ООО "Наша компания"
+                        </p>
+                        <p>
+                            <strong>ИНН:</strong>1000000001
+                        </p>
+                        <p>
+                            <strong>КПП:</strong>100000001
+                        </p>
+                        <p>
+                            <strong>Адрес:</strong>143350,
+                Москва г,
+                ул. Пушкина,
+                д. 1
+                        </p>
+                        <p>
+                            <strong>Банк:</strong>АО "БАНК"
+                        </p>
+                        <p>
+                            <strong>БИК:</strong>100000001
+                        </p>
+                        <p>
+                            <strong>Счет:</strong>10000000000000000001
+                        </p>
+                        <div class="contact-info">
+                            <p>
+                                <strong>Телефон:</strong>+7(495)100-00-01
+                            </p>
+                            <p>
+                                <strong>Email:</strong>company@company.com
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="company-details">
+                    <h4>Грузополучатель:</h4>
+                    <div class="company-details">
+                        <p>
+                            <strong>Наименование:</strong>ООО "Покупатель"
+                        </p>
+                        <p>
+                            <strong>ИНН:</strong>2000000002
+                        </p>
+                        <p>
+                            <strong>КПП:</strong>200000002
+                        </p>
+                        <p>
+                            <strong>Адрес:</strong>105187,
+                Москва г,
+                ул. Советская,
+                д. 5
+                        </p>
+                        <p>
+                            <strong>Банк:</strong>АО "БАНК"
+                        </p>
+                        <p>
+                            <strong>БИК:</strong>200000002
+                        </p>
+                        <p>
+                            <strong>Счет:</strong>20000000000000000002
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <div class="section-title">Товары и услуги</div>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>№</th><th>Наименование</th><th>Кол-во</th><th>Ед. изм.</th><th>Цена</th><th>Ставка НДС</th><th>Стоимость без НДС</th><th>Сумма НДС</th><th>Стоимость с НДС</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="product-row">
+                        <td>1</td><td><strong>Вентилятор, напольный</strong>
+                            <br>
+                            <small>Артикул: В-789</small>
+                            <br>
+                            <small>Код: 00000000064</small></td><td>4</td><td>шт</td><td>1,313.33</td><td>20%</td><td>5,253.33</td><td>1,050.67</td><td>6,304.00</td>
+                    </tr>
+                    <tr class="product-row">
+                        <td>2</td><td><strong>Монитор</strong>
+                            <br>
+                            <small>Код: 00000000128</small></td><td>2</td><td>шт</td><td>7,082.50</td><td>20%</td><td>14,165.00</td><td>2,833.00</td><td>16,998.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr class="total-row">
+                        <td colspan="6"><strong>ВСЕГО:</strong></td><td><strong>19,418.33</strong></td><td><strong>3,883.67</strong></td><td><strong>23,302.00</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+        <div class="section">
+            <div class="section-title">Дополнительная информация</div>
+            <p>
+                <strong>Дата отгрузки:</strong>10.06.2024
+            </p>
+            <p>
+                <strong>Склад:</strong>Кухня
+                        (код: 22222)
+                    
+            </p>
+        </div>
+        <div class="signature">
+            <p>Генеральный директор</p>
+            <p>Иванов Иван Иванович</p>
+            <p>Дата: 10.06.2024</p>
+        </div>
+    </body>
+</html>
